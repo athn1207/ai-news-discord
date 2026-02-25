@@ -1,0 +1,10 @@
+# 環境変数（Webhook URL 等）は GitHub に上げない
+.env
+
+# 翻訳エラー時のログ（任意）
+translation_error.log
+
+# Python
+__pycache__/
+*.pyc
+venv/

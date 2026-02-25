@@ -1,0 +1,6 @@
+# AIニュース → Discord 投稿に必要なパッケージ
+requests>=2.28.0
+feedparser>=6.0.0
+praw>=7.7.0
+python-dotenv>=1.0.0
+deep-translator>=1.11.0
